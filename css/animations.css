@@ -1,0 +1,11 @@
+@keyframes heroZoom{from{transform:scale(1.09)}to{transform:scale(1)}}@keyframes toastIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}.hero-content>*{animation:rise .8s both}.hero-content .eyebrow{animation-delay:.15s}.hero-content h1{animation-delay:.3s}.hero-copy{animation-delay:.5s}.hero-actions{animation-delay:.65s}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}.hero-stamp{animation:float 4s ease-in-out infinite}.dish-card,.intro-images img,.team-grid article,.experience-card{animation:rise .7s both}.scroll-cue:after{content:"";display:inline-block;width:25px;height:1px;background:var(--lime);margin-left:8px;vertical-align:middle;animation:linePulse 1.5s infinite}@keyframes linePulse{50%{width:42px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+[data-lucide]{width:18px;height:18px;stroke-width:1.8;vertical-align:middle;transition:transform .28s ease,color .28s ease}
+button:hover [data-lucide],a:hover [data-lucide]{transform:translateY(-2px) scale(1.08)}
+.cart-trigger:hover [data-lucide]{animation:bagBounce .55s ease}
+@keyframes bagBounce{0%,100%{transform:translateY(0) rotate(0)}35%{transform:translateY(-4px) rotate(-9deg)}70%{transform:translateY(0) rotate(6deg)}}
+.favorite.active{animation:heartPop .35s ease}
+@keyframes heartPop{50%{transform:scale(1.3)}}
+#admin-nav button:hover [data-lucide]{transform:translateX(3px) rotate(-4deg)}
+#notifications-btn:hover [data-lucide]{animation:bellRing .55s ease}
+@keyframes bellRing{0%,100%{transform:rotate(0)}25%{transform:rotate(13deg)}50%{transform:rotate(-13deg)}75%{transform:rotate(8deg)}}
+#theme-toggle:hover [data-lucide]{transform:rotate(35deg)}
